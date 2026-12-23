@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Birthday My Love</title>
+<style>
+body {
+  background: linear-gradient(#dff6ff, #87ceeb);
+  text-align: center;
+  font-family: Georgia, serif;
+  color: #245477;
+  padding: 40px 15px;
+}
+h1 { font-size: 35px; }
+.card {
+  background: white;
+  padding: 30px 15px;
+  border-radius: 25px;
+  margin-top: 50px;
+}
+.heart { color: #e879a5; font-size: 35px; }
+</style>
+</head>
+<body>
+<div class="card">
+<h1>Happy Birthday Ahmad! 🎂</h1>
+<p class="heart">♡ My Love ♡</p>
+<h2>You're My Special Person 💙</h2>
+<p>May your life always be filled with happiness, love and beautiful moments.</p>
+<p>Today is all about you!</p>
+<p>With lots of love ❤️</p>
+</div>
+</body>
+</html>
